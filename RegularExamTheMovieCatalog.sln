@@ -1,0 +1,25 @@
+﻿
+Microsoft Visual Studio Solution File, Format Version 12.00
+# Visual Studio Version 17
+VisualStudioVersion = 17.14.37111.16 d17.14
+MinimumVisualStudioVersion = 10.0.40219.1
+Project("{FAE04EC0-301F-11D3-BF4B-00C04F79EFBC}") = "RegularExamTheMovieCatalog", "RegularExamTheMovieCatalog\RegularExamTheMovieCatalog.csproj", "{06E60669-8655-4061-ABBA-D3B71910A62C}"
+EndProject
+Global
+	GlobalSection(SolutionConfigurationPlatforms) = preSolution
+		Debug|Any CPU = Debug|Any CPU
+		Release|Any CPU = Release|Any CPU
+	EndGlobalSection
+	GlobalSection(ProjectConfigurationPlatforms) = postSolution
+		{06E60669-8655-4061-ABBA-D3B71910A62C}.Debug|Any CPU.ActiveCfg = Debug|Any CPU
+		{06E60669-8655-4061-ABBA-D3B71910A62C}.Debug|Any CPU.Build.0 = Debug|Any CPU
+		{06E60669-8655-4061-ABBA-D3B71910A62C}.Release|Any CPU.ActiveCfg = Release|Any CPU
+		{06E60669-8655-4061-ABBA-D3B71910A62C}.Release|Any CPU.Build.0 = Release|Any CPU
+	EndGlobalSection
+	GlobalSection(SolutionProperties) = preSolution
+		HideSolutionNode = FALSE
+	EndGlobalSection
+	GlobalSection(ExtensibilityGlobals) = postSolution
+		SolutionGuid = {7C6BA6EF-C412-4DDC-9D36-0AFD507F71E9}
+	EndGlobalSection
+EndGlobal
